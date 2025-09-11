@@ -1,0 +1,12 @@
+{
+  "name": "lab2-git-javascript",
+  "version": "1.0.0",
+  "description": "A collection of JavaScript utility functions demonstrating Git workflows and Node.js module patterns.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
