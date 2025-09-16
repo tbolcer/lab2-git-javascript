@@ -1,4 +1,4 @@
-# Dependicies - usually you don't want to save the multitude of files npm may contain.  THere are exceptions though
+# Dependicies - usually you don't want to save the multitude of files npm may contain.  There are exceptions though
 node_modules/
 
 #Enviorment - may contain passwords, API keys, and other sensitive information .env
