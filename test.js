@@ -31,8 +31,12 @@ describe('Math Module', () => {
             assert.throws(() => math.sqrt(-4), /Cannot calculate square root of negative number/);
         });
 
-        it('should throw error when adding strings ', () => {
-            assert.throws(() => math.add("two", "five"), /Add numbers only/);
+        it('should throw error when adding strings', () => {
+            assert.throws(() => math.add("two", "five"), /Cannot add strings!/);
+        });
+
+        it('should throw an error for negative numbers', () => {
+            assert.throws(() => math.factorial(-6), /Factorial not defined for negative numbers/);
         });
     });
 });
@@ -46,6 +50,10 @@ describe('String Module', () => {
         it('should throw error for non-string input to reverse', () => {
             assert.throws(() => strings.reverse(123), /Input must be a string/);
         });
+
+        it('should throw error for non-string input to countVowels', () => {
+            assert.throws(() => strings.countVowels(123), /Input must be a string/);
+        });
     });
 });
 
@@ -58,6 +66,10 @@ describe('Array Module', () => {
 
         it('should throw error for empty array average', () => {
             assert.throws(() => arrays.average([]), /Input must be a non-empty array/);
+        });
+
+        it('should throw error for non array', () => {
+            assert.throws(() => arrays.filterEven(), /Input must be an array/);
         });
     });
 });
